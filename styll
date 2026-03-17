@@ -1,0 +1,79 @@
+: raiz {
+    --verde :  # 2d5a27 ;
+}
+
+corpo {
+    família-da-fonte : sem serifa;
+    fundo :  # e8f5e9 ;
+    exibição : flexível;
+    justificar-conteúdo : centralizado;
+    preenchimento :  20 px ;
+}
+
+. contêiner {
+    largura :  100 % ;
+    largura máxima :  500 px ;
+    fundo : branco;
+    preenchimento :  20 px ;
+    raio da borda :  24 px ;
+    box-shadow :  0  5 px  15 px  rgba ( 0 ,  0 ,  0 ,  0.1 );
+}
+
+cabeçalho {
+    alinhamento-do-texto : centralizado;
+    cor :  var ( --verde );
+}
+
+. config-fazenda ,
+. painel {
+    exibição : flexível;
+    espaçamento :  10 px ;
+    margem-inferior :  20 px ;
+}
+
+entrada ,
+botão {
+    preenchimento :  10 px ;
+    raio da borda :  5 px ;
+    borda :  1 px sólida # ddd ;
+    flex :  1 ;
+}
+
+botão {
+    fundo :  var ( --verde );
+    Cor : branca;
+    peso da fonte : negrito;
+    cursor : ponteiro;
+    borda : nenhuma;
+}
+
+. cartão {
+    flex :  1 ;
+    preenchimento :  15 px ;
+    raio da borda :  10 px ;
+    alinhamento-do-texto : centralizado;
+    fundo :  # f9f9f9 ;
+    borda - inferior :  4px sólida #ccc ;
+}
+
+. ícone {
+    tamanho da fonte :  30 px ;
+}
+
+. caixa-de-status {
+    alinhamento-do-texto : centralizado;
+    preenchimento :  10 px ;
+    raio da borda :  8 px ;
+    peso da fonte : negrito;
+    fundo :  # eee ;
+}
+
+. sucesso {
+    cor da borda :  # 27ae60 ;
+    fundo :  # eafaf1  !importante ;
+}
+
+. alerta {
+    cor da borda :  # e67e22 ;
+    fundo :  # fef5e7  !importante ;
+}
